@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewspot" content="width=device-width, initial-scale=1.0">
+        <title> World Wide Handlooms</title>
+    <link rel="icon"  href="https://imgcdn.stablediffusionweb.com/2024/11/16/3336e9de-21b8-48a8-b477-b618b5eff037.jpg" />
+        <link rel="stylesheet" href="Q&A.css"/>
+    </head>
+    <body>
+        <header>World Wide Handlooms</header>
+        <section>
+            <h1>Review/Q&A:- </h1>
+            <div class="grid">
+                <div>
+                    <label>Full Name :- </label>
+                    <input type="text" id="fullname" placeholder="Enter your Name"/>
+                </div>
+                <div>
+                    <label>Product Name :- </label>
+                    <input type="text" id="productname" placeholder="Enter product Name"/>
+                </div>
+                <div>
+                    <label>Residence :- </label>
+                    <input type="text" id="residence" placeholder="Enter your home address"/>
+                </div>
+                <div>
+                    <label>Any quaries ? </label>
+                    <input type="text" id="anyquaries" placeholder="Enter review about product"/>
+                </div>
+            </div>
+            <div class="grid">
+                <div>
+                    <label>Email ID :- </label>
+                    <input type="text" id="emailid" placeholder="Enter Email ID"/>
+                </div>
+                <div>
+                    <label>Phone Number :- </label>
+                    <input type="text" id="phonenumber" placeholder="Enter Phone Number"/>
+                </div>
+            </div>
+            <div class="grid">
+                <div>
+                    <label>Select Country :- </label>
+                    <select id="country">
+                        <option>Select</option>
+                        <option value="India">India</option>
+                        <option value="China">China</option>
+                        <option value="USA">USA</option>
+                        <option value="UK">UK</option>
+                        <option value="JAPAN">JAPAN</option>
+                        <option value="KOREA">KOREA</option>
+                        <option value="THAILAND">THAILAND</option>
+                        <option value="UAE">UAE</option>
+                    </select>
+                </div>
+                <div>
+                    <label>Date Of Dispatch :- </label>
+                    <input type="date" id="dod"/>
+                </div>
+                <div>
+                    <label>Rate this product:- </label>
+                    <input type="radio" name="rating" id="star1" value="1">
+                    <label for="star1">&#9733;</label>
+                    <input type="radio" name="rating" id="star2" value="2">
+                    <label for="star2">&#9733&#9733;</label>
+                    <input type="radio" name="rating" id="star3" value="3">
+                    <label for="star3">&#9733&#9733&#9733;</label>
+                    <input type="radio" name="rating" id="star4" value="4">
+                    <label for="star4">&#9733&#9733&#9733&#9733;</label>
+                    <input type="radio" name="rating" id="star5" value="5">
+                    <label for="star5">&#9733&#9733&#9733&#9733&#9733;</label>
+                </div>
+                    <p id="selectedRating"></p>
+                <div class="terms">
+                    <input type="checkbox" id="terms"/>
+                    <label>Accept Terms and Conditions.</label>
+                </div>
+                <button onclick="submit()">Submit</button>
+        </section>
+        <footer>copyright@2025, All rights are reserved.</footer>
+    </body>
+    <script>
+        function submit(){
+            fullname.style.border= "";
+            productname.style.border= "";
+            residence.style.border= "";
+            anyquaries.style.border= "";
+            emailid.style.border= "";
+            phonenumber.style.border= "";
+            country.style.border= "";
+            dod.style.border= "";
+            if(fullname.value == ""){
+                fullname.style.border = "1px solid gold";
+                fullname.focus();
+                return;
+            }
+            if(productname.value == ""){
+                productname.style.border = "1px solid gold";
+                productname.focus();
+                return;
+            }
+            if(residence.value == ""){
+                residence.style.border = "1px solid gold";
+                residence.focus();
+                return;
+            }
+            if(anyquaries.value == ""){
+                anyquaries.style.border = "1px solid gold";
+                anyquaries.focus();
+                return;
+            }
+            if(emailid.value == ""){
+                emailid.style.border = "1px solid gold";
+                emailid.focus();
+                return;
+            }
+            if(phonenumber.value == ""){
+                phonenumber.style.border = "1px solid gold";
+                phonenumber.focus();
+                return;
+            }
+            if(country.value == "select" || country.value == ""){
+                country.style.border = "1px solid gold";
+                country.focus();
+                return;
+            }
+            if(dod.value == ""){
+                dod.style.border = "1px solid gold";
+                dod.focus();
+                return;
+            }
+            if(!terms.checked){
+                alert("please accept terms and conditions");
+                terms.focus();
+                return;
+            }
+            alert("THANK YOU! Your Review has been Submitted Successfully.");
+        }
+    </script>
+</html>
+
